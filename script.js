@@ -1,4 +1,4 @@
-/* Local Presence Point — script */
+/* Presence Point — script */
 
 (function(){
 

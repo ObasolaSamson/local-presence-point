@@ -1,4 +1,4 @@
-# Local Presence Point — marketing site
+# Presence Point — marketing site
 
 A static, single-page marketing site. No framework, no build step.
 
